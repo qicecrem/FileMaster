@@ -1,0 +1,22 @@
+<RCC>
+    <qresource prefix="/">
+        <file>style.qss</file>
+        <file>img/back.svg</file>
+        <file>img/forward.svg</file>
+        <file>img/refresh.svg</file>
+        <file>img/up.svg</file>
+        <file>img/copy.svg</file>
+        <file>img/cut.svg</file>
+        <file>img/delete.svg</file>
+        <file>img/folder_new.svg</file>
+        <file>img/icon.svg</file>
+        <file>img/list.svg</file>
+        <file>img/paste.svg</file>
+        <file>img/rename.svg</file>
+        <file>img/search.svg</file>
+        <file>img/settings.svg</file>
+        <file>img/batch_rename.svg</file>
+        <file>img/organize.svg</file>
+        <file>img/clean.svg</file>
+    </qresource>
+</RCC>
